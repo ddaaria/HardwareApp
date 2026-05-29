@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="HardwareApp/HardwareApp.csproj" Id="8ff8b424-b512-46d9-975d-2b8076d3c357">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
